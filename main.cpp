@@ -44,6 +44,9 @@ int main() {
                 cout << b.id << " " << b.title << " by " << b.author 
                      << (b.issued ? " (Issued)" : " (Available)") << endl;
             }
+            else{
+                cout<<"Invalid Number!";
+            }
         }
     } while(choice != 4);
     cout<<"Exit!\nThank you!";
